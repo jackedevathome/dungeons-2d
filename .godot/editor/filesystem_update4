@@ -1,2 +1,4 @@
 res://scenes/map_generator.tscn
 res://scripts/map_generator.gd
+res://scripts/util.gd
+res://scripts/debug.gd
